@@ -49,8 +49,8 @@ $\text{\color{#b54d73} CHECK}$ $\text{\color{#b86d7e}⠀RENTRY　 }$ $\text{\col
    <details>
   <summary>AWARDS</summary><h5 align="center">
      <a href="https://github.com/pt-hall-of-media">pt-hall-of-media</a> <br>  <a href=https://github.com/paw-town>paw-town<a> <br>
-            <br>
-                
+         <a href=https://github.com/pt-fandom>pt-fandom</a> <br>
+        <br>
  <br>
                 </div>
                 <br>
